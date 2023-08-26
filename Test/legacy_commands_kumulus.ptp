@@ -1,0 +1,164 @@
+VERSION
+8
+
+COMMSETTINGS
+0
+COM4
+COM2
+9600
+2
+0
+4
+0
+0
+
+COMMDISPLAY
+0
+
+VERSATAP
+0
+
+CHANNELALIAS
+
+
+
+SEND
+0
+Close Compressor & Fan
+6F
+0
+5
+
+SEND
+1
+Open Compressor & Fan
+4F
+0
+5
+
+SEND
+2
+Close Compressor
+63
+0
+5
+
+SEND
+3
+Open Compressor
+43
+0
+5
+
+SEND
+4
+Close Fan
+66
+0
+5
+
+SEND
+5
+Open Fan
+46
+0
+5
+
+SEND
+6
+Close Pump
+70
+0
+5
+
+SEND
+7
+Open Pump
+50
+0
+5
+
+SEND
+8
+Close EV1
+77
+0
+5
+
+SEND
+9
+Open EV1
+57
+0
+5
+
+SEND
+10
+Close EV2
+73
+0
+5
+
+SEND
+11
+Open EV2
+53
+0
+5
+
+SEND
+12
+Close EV3
+61
+0
+5
+
+SEND
+13
+Open EV3
+41
+0
+5
+
+SEND
+14
+Close UV1
+76
+0
+5
+
+SEND
+15
+Open UV1
+56
+0
+5
+
+SEND
+16
+Close UV2
+6B
+0
+5
+
+SEND
+17
+Open UV2
+4B
+0
+5
+
+SEND
+18
+Close Step Motor
+78
+0
+5
+
+SEND
+19
+Open Step Motor
+58
+0
+5
+
