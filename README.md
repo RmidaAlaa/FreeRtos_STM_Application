@@ -1,11 +1,4 @@
-KumulusOneMachine
-================
 
-Contents
-========
-
-- [KumulusOneMachine](#kumulusonemachine)
-- [Contents](#contents)
 - [Overview](#overview)
 - [Features](#features)
 - [License](#license)
