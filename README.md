@@ -6,12 +6,9 @@
   - [Debug](#debug)
   - [Release](#release)
 
-# Overview
-KumulusOneMachine: embedded device that reads and pushes sensors data related to KumulusOne device.
-
 # Features
 - Report sensor data via serial link periodically (water level, water pressure, temperatures, humidity, thermic signals)  
-- Execute relay commands (compressor, fan, pump, EVs, UVs, Motor)  
+- Execute relay commands (AC motor, fan, pump, EVs)  
 - Report relay current status via serial link  
 - Report command results via serial link  
 - Report software version via serial link  
