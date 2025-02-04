@@ -1,21 +1,17 @@
 
 - [Overview](#overview)
 - [Features](#features)
-- [License](#license)
 - [Build configurations](#build-configurations)
   - [Debug](#debug)
   - [Release](#release)
-
+# Overview
+This project provides an optimized implementation of FreeRTOS functionality and features tailored for a typical smart farm application.
 # Features
 - Report sensor data via serial link periodically (water level, water pressure, temperatures, humidity, thermic signals)  
 - Execute relay commands (AC motor, fan, pump, EVs)  
 - Report relay current status via serial link  
 - Report command results via serial link  
 - Report software version via serial link  
-
-# License
- 
-[MIT](https://choosealicense.com/licenses/mit/)
 
 # Build configurations
 
