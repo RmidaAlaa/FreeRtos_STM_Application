@@ -1,22 +1,17 @@
+# FreeRTOS Smart Farm Firmware (STM32)
 
-- [Overview](#overview)
-- [Features](#features)
-- [Build configurations](#build-configurations)
-  - [Debug](#debug)
-  - [Release](#release)
-# Overview
-This project provides an optimized implementation of FreeRTOS functionality and features tailored for a typical smart farm application.
-# Features
-- Report sensor data via serial link periodically (water level, water pressure, temperatures, humidity, thermic signals)  
-- Execute relay commands (AC motor, fan, pump, EVs)  
-- Report relay current status via serial link  
-- Report command results via serial link  
-- Report software version via serial link  
+Firmware I wrote for a smart farm controller based on the STM32F410RB, using FreeRTOS.
 
-# Build configurations
+## Features
+- Acquisition task that reads water level, water pressure, temperature and humidity
+- Command task that drives relays (AC motor, fan, pump, solenoid valves)
+- Serial protocol to report sensor data, relay states, command results and firmware version
 
-## Debug
-A “debug” configuration of your firmware/program is compiled with full symbolic debug information and no optimization.
+## Structure
+- `Src/app` – application tasks (acquisition and commands)
+- `Src/bsp` – board support, drivers and HAL
+- `Src/tbx` – small utilities (FIFO, averaging, trace)
+- `Test` – serial command test sequences
 
-## Release
-A “release” configuration of your firmware/program does not contain symbolic debug information and is optimized for the firmware size or speed.
+## Build
+Open the project in STM32CubeIDE and build the **Debug** or **Release** configuration. Hardware config is in `KumulusMachineSTM32F410RBTx.ioc`.
